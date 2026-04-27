@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZEINAB — Infusions Botaniques de Prestige</title>
+  <meta name="description" content="ZEINAB propose des infusions botaniques de prestige : Pain de Singe, Hibiscus, Gingembre. 100% naturel, sans conservateurs, sans colorants. 330ml." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────────── -->
+  <header class="nav" role="banner">
+    <div class="container nav__inner">
+      <a href="#" class="nav__brand" aria-label="ZEINAB accueil">
+        <span class="nav__brand-name">Zeinab</span>
+        <span class="nav__brand-sub">Infusions Botaniques de Prestige</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#produits">Nos Infusions</a>
+        <a href="#histoire">Notre Histoire</a>
+        <a href="#valeurs">Valeurs</a>
+      </nav>
+
+      <button class="btn btn--outline" type="button">Commander</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── Hero ───────────────────────────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+
+        <div class="hero__content fade-up">
+          <div class="hero__eyebrow">
+            <span class="hero__eyebrow-line" aria-hidden="true"></span>
+            <span class="hero__eyebrow-text">Depuis les terres d'Afrique</span>
+          </div>
+
+          <h1 class="hero__title" id="hero-title">
+            La nature,<br/>
+            <em>distillée</em> en<br/>
+            prestige.
+          </h1>
+
+          <p class="hero__body">
+            Des infusions fraîches élaborées à partir d'ingrédients botaniques d'exception — Pain de Singe, Hibiscus, Gingembre. Aucun compromis sur la nature.
+          </p>
+
+          <div class="hero__actions">
+            <button class="btn btn--solid" type="button">Découvrir les variétés</button>
+            <a href="#histoire" class="hero__link">Notre histoire</a>
+          </div>
+        </div>
+
+        <div class="hero__visual fade-up" data-delay="2" aria-hidden="true">
+          <span class="hero__ring"></span>
+
+          <!-- Slideshow -->
+          <div class="hero__slideshow">
+
+            <div class="hero__slide active" data-color="#C0392B" data-name="Pain de Singe &amp; Fruit Rouge">
+              <img src="images/pain-singe-fruit-rouge.jpg" alt="Pain de Singe &amp; Fruit Rouge"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+              <div class="hero__slide-ph" style="background:linear-gradient(145deg,#e05a50,#C0392B);display:none;">Pain de Singe<br/>&amp; Fruit Rouge</div>
+            </div>
+
+            <div class="hero__slide" data-color="#8B1A2F" data-name="Hibiscus &amp; Menthe">
+              <img src="images/hibiscus-menthe.jpg" alt="Hibiscus &amp; Menthe"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+              <div class="hero__slide-ph" style="background:linear-gradient(145deg,#b8344e,#8B1A2F);display:none;">Hibiscus<br/>&amp; Menthe</div>
+            </div>
+
+            <div class="hero__slide" data-color="#C49A5A" data-name="Pain de Singe &amp; Lait">
+              <img src="images/pain-singe-lait.jpg" alt="Pain de Singe &amp; Lait"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+              <div class="hero__slide-ph" style="background:linear-gradient(145deg,#d4b88a,#C49A5A);display:none;">Pain de Singe<br/>&amp; Lait</div>
+            </div>
+
+            <div class="hero__slide" data-color="#C8A830" data-name="Gingembre &amp; Ananas">
+              <img src="images/gingembre-ananas.jpg" alt="Gingembre &amp; Ananas"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+              <div class="hero__slide-ph" style="background:linear-gradient(145deg,#ddc060,#C8A830);display:none;">Gingembre<br/>&amp; Ananas</div>
+            </div>
+
+          </div>
+
+          <!-- Label + dots en dehors du slideshow (hors overflow:hidden) -->
+          <div class="hero__slide-label">
+            <span class="hero__slide-dot-color"></span>
+            <span class="hero__slide-name">Pain de Singe &amp; Fruit Rouge</span>
+          </div>
+
+          <div class="hero__dots">
+            <button class="hero__dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="hero__dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="hero__dot" data-index="2" aria-label="Slide 3"></button>
+            <button class="hero__dot" data-index="3" aria-label="Slide 4"></button>
+          </div>
+
+          <span class="hero__badge hero__badge--tl">330 ml · Fraîche</span>
+          <span class="hero__badge hero__badge--br">100% Naturel</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Brand Values ────────────────────────────────────────── -->
+    <section class="values" id="valeurs" aria-label="Nos engagements">
+      <div class="container">
+        <ul class="values__grid">
+          <li class="values__item fade-up" data-delay="1">
+            <span class="values__icon" aria-hidden="true">🌿</span>
+            <div class="values__text">
+              <span class="values__title">100% Naturel</span>
+              <span class="values__sub">Ingrédients botaniques bruts</span>
+            </div>
+          </li>
+          <li class="values__item fade-up" data-delay="2">
+            <span class="values__icon" aria-hidden="true">✦</span>
+            <div class="values__text">
+              <span class="values__title">Sans Conservateurs</span>
+              <span class="values__sub">Infusion fraîche, jamais altérée</span>
+            </div>
+          </li>
+          <li class="values__item fade-up" data-delay="3">
+            <span class="values__icon" aria-hidden="true">◇</span>
+            <div class="values__text">
+              <span class="values__title">Sans Colorants</span>
+              <span class="values__sub">La couleur vient du fruit lui-même</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ── Products ───────────────────────────────────────────── -->
+    <section class="products" id="produits" aria-labelledby="produits-title">
+      <div class="container">
+
+        <header class="products__header">
+          <div>
+            <span class="section-label">Nos Variétés</span>
+            <h2 class="products__title" id="produits-title">
+              Quatre <em>expressions</em><br/>botaniques
+            </h2>
+          </div>
+          <span class="products__count">04 infusions</span>
+        </header>
+
+        <ul class="products__grid">
+
+          <!-- Card 1 — Pain de Singe & Fruit Rouge -->
+          <li class="card card--red fade-up" data-delay="1">
+            <div class="card__image-wrap">
+              <img
+                src="images/pain-singe-fruit-rouge.jpg"
+                alt="Pain de Singe &amp; Fruit Rouge — infusion rose et fruitée"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="card__placeholder" style="display:none;">Pain de Singe<br/>&amp; Fruit Rouge</div>
+              <span class="card__accent" aria-hidden="true"></span>
+            </div>
+            <div class="card__body">
+              <span class="card__badge">330 ml · Infusion Fraîche</span>
+              <h3 class="card__name">Pain de Singe<br/>&amp; Fruit Rouge</h3>
+              <p class="card__desc">La douceur veloutée du baobab rencontre l'intensité vive des fruits rouges dans une infusion riche et fruitée.</p>
+              <div class="card__footer">
+                <span class="card__price">100% Naturel · Sans conservateurs</span>
+                <button class="btn btn--card" type="button">Découvrir</button>
+              </div>
+            </div>
+          </li>
+
+          <!-- Card 2 — Hibiscus & Menthe -->
+          <li class="card card--bordeaux fade-up" data-delay="2">
+            <div class="card__image-wrap">
+              <img
+                src="images/hibiscus-menthe.jpg"
+                alt="Hibiscus &amp; Menthe — infusion rouge profond"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="card__placeholder" style="display:none;">Hibiscus<br/>&amp; Menthe</div>
+              <span class="card__accent" aria-hidden="true"></span>
+            </div>
+            <div class="card__body">
+              <span class="card__badge">330 ml · Infusion Fraîche</span>
+              <h3 class="card__name">Hibiscus<br/>&amp; Menthe</h3>
+              <p class="card__desc">L'hibiscus rouge profond s'unit à la menthe fraîche pour une infusion à la fois florale, vive et désaltérante.</p>
+              <div class="card__footer">
+                <span class="card__price">100% Naturel · Sans conservateurs</span>
+                <button class="btn btn--card" type="button">Découvrir</button>
+              </div>
+            </div>
+          </li>
+
+          <!-- Card 3 — Pain de Singe & Lait -->
+          <li class="card card--beige fade-up" data-delay="3">
+            <div class="card__image-wrap">
+              <img
+                src="images/pain-singe-lait.jpg"
+                alt="Pain de Singe &amp; Lait — infusion crémeuse et beige"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="card__placeholder" style="display:none;">Pain de Singe<br/>&amp; Lait</div>
+              <span class="card__accent" aria-hidden="true"></span>
+            </div>
+            <div class="card__body">
+              <span class="card__badge">330 ml · Infusion Fraîche</span>
+              <h3 class="card__name">Pain de Singe<br/>&amp; Lait</h3>
+              <p class="card__desc">Le fruit du baobab infusé dans du lait doux pour une boisson crémeuse, enveloppante et subtilement acidulée.</p>
+              <div class="card__footer">
+                <span class="card__price">100% Naturel · Sans conservateurs</span>
+                <button class="btn btn--card" type="button">Découvrir</button>
+              </div>
+            </div>
+          </li>
+
+          <!-- Card 4 — Gingembre & Ananas -->
+          <li class="card card--gold fade-up" data-delay="4">
+            <div class="card__image-wrap">
+              <img
+                src="images/gingembre-ananas.jpg"
+                alt="Gingembre &amp; Ananas — infusion dorée et épicée"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="card__placeholder" style="display:none;">Gingembre<br/>&amp; Ananas</div>
+              <span class="card__accent" aria-hidden="true"></span>
+            </div>
+            <div class="card__body">
+              <span class="card__badge">330 ml · Infusion Fraîche</span>
+              <h3 class="card__name">Gingembre<br/>&amp; Ananas</h3>
+              <p class="card__desc">Le piquant du gingembre frais s'harmonise avec la sucrosité tropicale de l'ananas dans une infusion ensoleillée et revigorante.</p>
+              <div class="card__footer">
+                <span class="card__price">100% Naturel · Sans conservateurs</span>
+                <button class="btn btn--card" type="button">Découvrir</button>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ── About ───────────────────────────────────────────────── -->
+    <section class="about" id="histoire" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__inner">
+
+          <div class="about__illustration fade-up" aria-hidden="true">
+            <div class="about__illustration-frame">
+              <!-- Botanical SVG illustration -->
+              <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Baobab trunk -->
+                <rect x="138" y="180" width="24" height="80" rx="4" fill="#C49A5A" opacity="0.6"/>
+                <!-- Baobab crown -->
+                <ellipse cx="150" cy="160" rx="72" ry="48" fill="none" stroke="#1E1A15" stroke-width="1.5" opacity="0.4"/>
+                <ellipse cx="150" cy="148" rx="55" ry="38" fill="#D4C4A8" opacity="0.35"/>
+                <!-- Branches -->
+                <path d="M150 160 Q110 130 85 110" stroke="#1E1A15" stroke-width="1.8" opacity="0.5"/>
+                <path d="M150 160 Q185 128 210 112" stroke="#1E1A15" stroke-width="1.8" opacity="0.5"/>
+                <path d="M150 155 Q148 125 150 100" stroke="#1E1A15" stroke-width="1.5" opacity="0.5"/>
+                <path d="M150 158 Q122 148 100 155" stroke="#1E1A15" stroke-width="1.3" opacity="0.4"/>
+                <path d="M150 158 Q178 146 200 153" stroke="#1E1A15" stroke-width="1.3" opacity="0.4"/>
+                <!-- Leaves -->
+                <ellipse cx="85" cy="108" rx="12" ry="7" fill="#8B9E6B" opacity="0.5" transform="rotate(-20 85 108)"/>
+                <ellipse cx="210" cy="110" rx="12" ry="7" fill="#8B9E6B" opacity="0.5" transform="rotate(20 210 110)"/>
+                <ellipse cx="150" cy="98" rx="10" ry="6" fill="#8B9E6B" opacity="0.5"/>
+                <ellipse cx="100" cy="153" rx="10" ry="6" fill="#8B9E6B" opacity="0.45" transform="rotate(-10 100 153)"/>
+                <ellipse cx="200" cy="151" rx="10" ry="6" fill="#8B9E6B" opacity="0.45" transform="rotate(10 200 151)"/>
+                <!-- Small berries -->
+                <circle cx="82" cy="104" r="4" fill="#C0392B" opacity="0.55"/>
+                <circle cx="93" cy="101" r="3" fill="#C0392B" opacity="0.45"/>
+                <circle cx="210" cy="106" r="4" fill="#C0392B" opacity="0.55"/>
+                <circle cx="220" cy="108" r="3" fill="#C0392B" opacity="0.45"/>
+                <!-- Hibiscus flower -->
+                <g transform="translate(50 200) scale(0.7)">
+                  <path d="M30 30 Q10 10 0 0 Q20 5 30 30 Z" fill="#8B1A2F" opacity="0.5"/>
+                  <path d="M30 30 Q50 10 60 0 Q40 5 30 30 Z" fill="#8B1A2F" opacity="0.5"/>
+                  <path d="M30 30 Q10 50 0 60 Q5 40 30 30 Z" fill="#8B1A2F" opacity="0.5"/>
+                  <path d="M30 30 Q50 50 60 60 Q55 40 30 30 Z" fill="#8B1A2F" opacity="0.5"/>
+                  <circle cx="30" cy="30" r="6" fill="#C0392B" opacity="0.6"/>
+                </g>
+                <!-- Decorative circles -->
+                <circle cx="150" cy="150" r="120" stroke="#1E1A15" stroke-width="0.8" opacity="0.1"/>
+                <circle cx="150" cy="150" r="140" stroke="#1E1A15" stroke-width="0.5" stroke-dasharray="4 8" opacity="0.1"/>
+              </svg>
+            </div>
+            <span class="about__decor-ring"></span>
+            <blockquote class="about__quote">
+              "La botanique africaine, une richesse que le monde mérite de goûter."
+            </blockquote>
+          </div>
+
+          <div class="about__content">
+            <span class="section-label">Notre Histoire</span>
+            <h2 class="about__title" id="about-title">
+              L'héritage botanique<br/>
+              de <em>l'Afrique</em>,<br/>
+              en bouteille.
+            </h2>
+
+            <p class="about__text fade-up">
+              ZEINAB est née d'une conviction simple : les trésors botaniques d'Afrique méritent d'être partagés avec le monde, sans altération, sans artifice. Le Pain de Singe — fruit du baobab sacré — l'Hibiscus et le Gingembre portent en eux des siècles de savoir ancestral.
+            </p>
+            <p class="about__text fade-up" data-delay="1">
+              Chaque bouteille est une infusion fraîche, préparée avec soin, qui honore la richesse naturelle de ces ingrédients. Aucun conservateur, aucun colorant — seulement la nature à son meilleur.
+            </p>
+
+            <p class="about__signature fade-up" data-delay="2">Zeinab</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA Banner ──────────────────────────────────────────── -->
+    <section class="cta-banner" aria-labelledby="cta-title">
+      <div class="container cta-banner__inner">
+        <span class="section-label cta-banner__label">Prêt à commander ?</span>
+        <h2 class="cta-banner__title" id="cta-title">
+          Prêt à découvrir<br/>
+          <em>nos infusions ?</em>
+        </h2>
+        <p class="cta-banner__sub">
+          Quatre variétés botaniques, 100% naturelles, livrées fraîches directement chez vous.
+        </p>
+        <button class="btn btn--cta btn--large" type="button">Commander maintenant</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ─────────────────────────────────────────────── -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__brand-name">Zeinab</span>
+        <span class="footer__brand-sub">Infusions Botaniques de Prestige</span>
+      </div>
+      <span class="footer__center">
+        330 ml · 100% Naturel · Sans Conservateurs · Sans Colorants
+      </span>
+      <span class="footer__right">
+        © 2025 Zeinab. Tous droits réservés.
+      </span>
+    </div>
+  </footer>
+
+  <!-- ── Scripts ───────────────────────────────────────────── -->
+  <script>
+    /* --- Scroll fade-in --- */
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    /* --- Hero slideshow --- */
+    const slides   = document.querySelectorAll('.hero__slide');
+    const dots     = document.querySelectorAll('.hero__dot');
+    const nameEl   = document.querySelector('.hero__slide-name');
+    const colorDot = document.querySelector('.hero__slide-dot-color');
+    let current = 0;
+    let timer;
+
+    function goTo(index) {
+      slides[current].classList.remove('active');
+      dots[current].classList.remove('active');
+
+      current = (index + slides.length) % slides.length;
+
+      slides[current].classList.add('active');
+      dots[current].classList.add('active');
+
+      const slide = slides[current];
+      const name  = slide.dataset.name;
+      const color = slide.dataset.color;
+
+      /* Fade the label text */
+      nameEl.style.opacity = '0';
+      setTimeout(() => {
+        nameEl.innerHTML = name;
+        nameEl.style.opacity = '1';
+      }, 200);
+
+      colorDot.style.background = color;
+    }
+
+    function next() { goTo(current + 1); }
+
+    function startAuto() {
+      clearInterval(timer);
+      timer = setInterval(next, 2000);
+    }
+
+    /* Dot clicks */
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        goTo(parseInt(dot.dataset.index));
+        startAuto();
+      });
+    });
+
+    startAuto();
+  </script>
+
+</body>
+</html>
